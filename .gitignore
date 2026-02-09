@@ -1,0 +1,5 @@
+
+*.txt
+*.enc
+*.tmp
+Test-Encryption.ps1
